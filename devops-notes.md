@@ -23,6 +23,30 @@
 - Upload/download files to/from remote servers
 - Manage infrastructure without switching terminals
 
+### 4. Sequential Thinking MCP
+- Enables structured, step-by-step reasoning for complex problems
+- Breaks down multi-step tasks into traceable thought chains
+- Supports revision, branching, and backtracking through problem-solving steps
+- Useful for debugging, architectural planning, and root cause analysis
+- Each thought can build on, question, or revise previous insights
+- Generates and verifies solution hypotheses before committing to an answer
+
+**Example use cases in DevOps:**
+- Diagnosing a multi-layer infrastructure failure step by step
+- Planning a zero-downtime migration with branching decision logic
+- Evaluating trade-offs between deployment strategies systematically
+
+```json
+{
+  "mcpServers": {
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+    }
+  }
+}
+```
+
 ---
 
 ## Benefits for DevOps
